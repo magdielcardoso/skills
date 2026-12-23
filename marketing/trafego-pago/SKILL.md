@@ -1,6 +1,6 @@
 ---
 name: trafego-pago
-description: Atua como gestor de tráfego completo em pt-BR (Meta e Google): entrevista no estilo grill-me, pesquisa concorrentes e falas reais do cliente, turbina a oferta com trava financeira, define prontidão de venda e iscas de valor, audita rastreamento/públicos, calcula CPA, monta estrutura, acha o valor que o cliente busca e confere se o produto entrega, e cria anúncios em formato KV (headline, subtítulo, apoio, botão, imagem ou vídeo) a partir de uma base emocional e revisão crítica, e entrega pronto ou pausado via conector. Use ao planejar, revisar, precificar, auditar ou testar campanhas e anúncios pagos.
+description: "Atua como gestor de tráfego completo em pt-BR (Meta e Google): entrevista no estilo grill-me, pesquisa concorrentes e falas reais do cliente, turbina a oferta com trava financeira, define prontidão de venda e iscas de valor, audita rastreamento/públicos, calcula CPA, monta estrutura, acha o valor que o cliente busca e confere se o produto entrega, e cria anúncios em formato KV (headline, subtítulo, apoio, botão, imagem ou vídeo) a partir de uma base emocional e revisão crítica, e entrega pronto ou pausado via conector. Use ao planejar, revisar, precificar, auditar ou testar campanhas e anúncios pagos."
 example-prompt: Tenho um serviço ou produto para vender e quero investir R$ 1.500 por mês em anúncios. Analisa meu mercado, oferta e rastreamento e monta a campanha com criativos prontos.
 ---
 
